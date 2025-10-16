@@ -1,0 +1,8 @@
+.card {
+  border: 2px solid #000;        /* black border */
+  padding: 20px;                /* space inside */
+  margin: 15px;                 /* space outside */
+  border-radius: 8px;           /* rounded corners */
+  background-color: #f9f9f9;    /* light background */
+  max-width: 400px;            /* card width */
+}
